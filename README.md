@@ -1,2 +1,12 @@
-# git-github-practice
-My first project to learn Git and GitHub.
+# Git and Github Practice
+This is my first Github repository.
+
+## What I am learning
+-Git
+-Github
+-Branches
+-Commits
+-Pull Requests
+
+## My goal
+Learn to contribute to open-source projects.
